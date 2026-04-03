@@ -1,0 +1,64 @@
+/* ─── Reset & Base ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-deep:       #0b1220;
+  --bg-card:       #131d30;
+  --bg-card-alt:   #1a2a4a;
+  --bg-muted:      rgba(255, 255, 255, 0.06);
+  --bg-hover:      rgba(255, 255, 255, 0.10);
+
+  --accent-blue:   #4a6fa5;
+  --accent-light:  #6b8fd4;
+
+  --text-primary:  #e8eaf0;
+  --text-secondary:rgba(232, 234, 240, 0.60);
+  --text-muted:    rgba(232, 234, 240, 0.38);
+
+  --border:        rgba(255, 255, 255, 0.09);
+  --border-focus:  rgba(255, 255, 255, 0.30);
+
+  --error-bg:      rgba(226, 75, 74, 0.14);
+  --error-border:  rgba(226, 75, 74, 0.32);
+  --error-text:    #f09595;
+
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   18px;
+  --radius-xl:   24px;
+
+  --font-serif: 'Georgia', 'Times New Roman', serif;
+  --font-sans:  -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; font-family: inherit; }
+input  { font-family: inherit; }
+
+/* ─── Animations ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
